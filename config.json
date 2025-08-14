@@ -1,0 +1,19 @@
+{
+  "name": "India's Clay Pit",
+  "tagline": "Silver Lake Indian Kitchen and Tandoor",
+  "phone": "(323) 555-0123",
+  "email": "hello@indiasclaypitla.com",
+  "address": "2815 Sunset Blvd, Silver Lake, Los Angeles, CA",
+  "order_links": {
+    "Direct Pickup": "#contact",
+    "DoorDash": "https://www.doordash.com/",
+    "Uber Eats": "https://www.ubereats.com/",
+    "Grubhub": "https://www.grubhub.com/"
+  },
+  "hours": {
+    "Mon-Thu": "11:30 AM - 9:30 PM",
+    "Fri-Sat": "11:30 AM - 10:30 PM",
+    "Sun": "12:00 PM - 9:00 PM"
+  },
+  "map_query": "https://www.google.com/maps/search/?api=1&query=India%27s+Clay+Pit+Silver+Lake+Los+Angeles"
+}

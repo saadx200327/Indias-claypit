@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>India's Clay Pit — Silver Lake</title>
+  <meta name="description" content="Tandoor fired Indian food in the heart of Silver Lake. Order online, book events, or plan catering.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon_192.png">
+  <meta property="og:title" content="India's Clay Pit — Silver Lake">
+  <meta property="og:description" content="Tandoor fired Indian food in the heart of Silver Lake.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <meta name="theme-color" content="#3a2416">
+  <link href="styles.css" rel="stylesheet">
+  <script defer src="script.js"></script>
+  <script defer src="menu.js"></script>
+  <script defer src="register-sw.js"></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Restaurant", "name": "India's Clay Pit", "address": {"@type": "PostalAddress", "streetAddress": "2815 Sunset Blvd", "addressLocality": "Los Angeles", "addressRegion": "CA", "postalCode": "90026"}, "telephone": "(323) 555-0123", "servesCuisine": ["Indian"], "url": "https://example.com", "priceRange": "$$", "image": ["assets/hero.jpg", "assets/dish1.jpg", "assets/dish2.jpg"], "openingHours": ["Mo-Th 11:30 AM - 9:30 PM", "Fr-Sa 11:30 AM - 10:30 PM", "Su 12:00 PM - 9:00 PM"]}
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#"><img src="icons/icon_96.png" alt="logo" class="brand-logo"> <span>India's Clay Pit</span></a>
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#order">Order</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="call-btn" href="tel:+13235550123">Call</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img src="assets/hero.jpg" alt="Tandoor fire and naan" class="hero-img">
+    <div class="hero-copy container">
+      <h1>Tandoor. Spice. Silver Lake.</h1>
+      <p>Classic North Indian flavors with a Los Angeles spirit.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#order">Order Now</a>
+        <a class="btn ghost" href="#events">Book an Event</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="highlights" class="container pad">
+    <h2>Favorites</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="assets/dish1.jpg" alt="Tandoori chicken on a platter">
+        <h3>Tandoori Chicken</h3>
+        <p>Clay oven roasted. Smoky and tender.</p>
+      </article>
+      <article class="card">
+        <img src="assets/dish2.jpg" alt="Chicken tikka masala in copper bowl">
+        <h3>Chicken Tikka Masala</h3>
+        <p>Velvety tomato cream sauce. A city favorite.</p>
+      </article>
+      <article class="card">
+        <img src="assets/dish3.jpg" alt="Vegetable biryani with herbs">
+        <h3>Vegetable Biryani</h3>
+        <p>Fragrant basmati, saffron and spice.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="menu" class="alt pad">
+    <div class="container">
+      <h2>Menu</h2>
+      <p class="sub">Vegetarian and vegan options available. Please ask about allergens.</p>
+      <div id="menu-root" class="menu-grid"></div>
+    </div>
+  </section>
+
+  <section id="order" class="container pad">
+    <h2>Order</h2>
+    <div class="order-grid" id="order-links"></div>
+    <p class="micro">Prefer to talk to a person? <a href="tel:+13235550123">Call us</a>.</p>
+  </section>
+
+  <section id="events" class="alt pad">
+    <div class="container">
+      <h2>Events and Catering</h2>
+      <div class="split">
+        <div>
+          <img src="assets/event.jpg" alt="Buffet dishes for a private event">
+        </div>
+        <div>
+          <p>Host your birthday, team dinner, or pop up at our Silver Lake dining room or let us bring the feast to you. Prix fixe menus and live tandoor stations available.</p>
+          <ul class="ticks">
+            <li>Dining room capacity 60 seated or 85 standing</li>
+            <li>Vegetarian and vegan menus by request</li>
+            <li>Beer and wine service available</li>
+          </ul>
+          <form id="event-form" action="https://formsubmit.co/owner@example.com" method="POST" class="form">
+            <input type="hidden" name="_subject" value="Event inquiry from website">
+            <label>Name <input required name="name" placeholder="Your name"></label>
+            <label>Email <input required type="email" name="email" placeholder="you@example.com"></label>
+            <label>Phone <input name="phone" placeholder="(###) ###-####"></label>
+            <label>Date <input type="date" name="date"></label>
+            <label>Message <textarea name="message" rows="4" placeholder="Tell us about your event or catering needs"></textarea></label>
+            <button class="btn primary" type="submit">Send inquiry</button>
+            <p class="micro">This form uses FormSubmit. Replace the email in <code>index.html</code> to receive messages.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="container pad">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="assets/interior.jpg" alt="Dining room">
+      <img src="assets/dish1.jpg" alt="Tandoori chicken">
+      <img src="assets/dish2.jpg" alt="Chicken tikka masala">
+      <img src="assets/dish3.jpg" alt="Vegetable biryani">
+    </div>
+  </section>
+
+  <section id="visit" class="alt pad">
+    <div class="container split">
+      <div>
+        <h2>Visit</h2>
+        <p><strong>Address</strong><br>2815 Sunset Blvd, Silver Lake, Los Angeles, CA</p>
+        <p><strong>Phone</strong><br><a href="tel:+13235550123">(323) 555-0123</a></p>
+        <p><strong>Hours</strong></p>
+        <ul class="hours" id="hours"></ul>
+        <div class="cta-row">
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=India%27s+Clay+Pit+Silver+Lake+Los+Angeles" target="_blank" rel="noopener">Open in Maps</a>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe title="Map" src="https://maps.google.com/maps?q=Silver%20Lake%2C%20Los%20Angeles&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container foot-grid">
+      <p>© <span id="year"></span> India's Clay Pit. All rights reserved.</p>
+      <p><a href="mailto:hello@indiasclaypitla.com">hello@indiasclaypitla.com</a></p>
+      <p><a href="privacy.html">Privacy</a></p>
+    </div>
+  </footer>
+</body>
+</html>
